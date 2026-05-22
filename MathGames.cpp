@@ -264,5 +264,6 @@ int main()
     srand((unsigned)time(NULL));
     StartGame();
 
+    cout << "MMMM";
     return 0;
 }
